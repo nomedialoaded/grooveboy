@@ -26,8 +26,8 @@ direct USB-MIDI line to your OP-1 or any other USB-MIDI synth. Every sound is ma
 ## Help test it
 
 Grooveboy has been tested on an original RG35XX with GarlicOS, a Linux PC, and an OP-1 over USB-MIDI.
-Other handhelds, firmwares and synths are still untested. Once the repository is open, device reports will be
-very welcome here.
+Other handhelds, firmwares and synths are still untested. Got one? [Sign up to test it](https://github.com/nomedialoaded/grooveboy/issues/new?template=1-test-request.yml),
+and your device goes on the board.
 
 ## Licence
 

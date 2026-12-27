@@ -1,0 +1,32 @@
+name: Device report
+description: You ran a Grooveboy build on a handheld, PC or with a synth. Tell me how it went, good or bad.
+title: "[device] "
+labels: ["device report"]
+body:
+  - type: input
+    id: device
+    attributes: {label: Device, placeholder: "e.g. RG35XX Plus, Miyoo Mini Plus, Steam Deck"}
+    validations: {required: true}
+  - type: input
+    id: os
+    attributes: {label: OS / firmware and version, placeholder: "e.g. GarlicOS 1.4.9, muOS, Ubuntu 24.04"}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Grooveboy version, placeholder: "shown on the title screen"}
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works?
+      options:
+        - label: It starts and shows the title screen
+        - label: Sound plays without crackles
+        - label: All buttons do what the manual says
+        - label: A USB-MIDI device is found (name it below)
+        - label: Battery icon shows a sensible value
+  - type: input
+    id: cpu
+    attributes: {label: CPU meter, description: "Menu › SYSTEM › CPU meter on, play a busy loop for a bit: what does it show?", placeholder: "e.g. 18 %"}
+  - type: textarea
+    id: notes
+    attributes: {label: Anything else, description: "What went wrong, what felt off. A photo or video is welcome. Logs: stdout.txt and events.log in the app folder."}

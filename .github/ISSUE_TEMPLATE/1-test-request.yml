@@ -1,0 +1,30 @@
+name: I want to test it
+description: Put your handheld, PC or synth on the board. Sign up to test a build before v1.0.
+title: "[test] "
+labels: ["test request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to help! Grooveboy has been tested on an original RG35XX with GarlicOS, a Linux PC and an OP-1.
+        Tell me what you have, and I'll get back to you here when there's a build to try.
+  - type: input
+    id: device
+    attributes: {label: Device, placeholder: "e.g. RG35XX Plus, RG28XX, Miyoo Mini Plus, Steam Deck, Linux PC"}
+    validations: {required: true}
+  - type: input
+    id: os
+    attributes: {label: OS or firmware, placeholder: "e.g. GarlicOS, muOS, Knulli, stock, Ubuntu 24.04"}
+    validations: {required: true}
+  - type: input
+    id: synths
+    attributes: {label: USB-MIDI gear (optional), placeholder: "e.g. OP-1, S-1, Keystep 37, a USB-MIDI cable"}
+  - type: dropdown
+    id: comfort
+    attributes:
+      label: Copying files to the SD card and reading a log file is
+      options: ["easy for me", "doable with instructions", "new to me"]
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: Anything else, description: "What would you make with it? Anything I should know about your setup?"}
