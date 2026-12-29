@@ -1,7 +1,7 @@
 # Grooveboy
 
 **A chord synth and a 16-track groovebox for the original Anbernic RG35XX (GarlicOS).**
-Free to use. **v1.0 is coming soon**: the downloads will appear here at release.
+Free and open source. **v1.0 is coming soon**: the code and the downloads will appear here at release.
 
 Seven chords under your thumbs, eight drum tracks and eight synth tracks, twenty-nine synth engines, and a
 direct USB-MIDI line to your OP-1 or any other USB-MIDI synth. Every sound is made on the handheld itself.
@@ -31,9 +31,7 @@ and your device goes on the board.
 
 ## Licence
 
-Grooveboy is free to download and use, also for the music you release: your music is yours.
-It is not open source: you may share unmodified copies for free, but not sell it, put it on hardware you sell,
-or distribute modified versions. See [LICENSE](LICENSE), which also lists the third-party parts.
+GNU General Public License v3.0 ([LICENSE](LICENSE)).
 
 Designed, sound-designed and tested by hand on real hardware; written with AI assistance (Claude Code).
 
