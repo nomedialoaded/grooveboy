@@ -1,0 +1,36 @@
+Grooveboy licence
+
+Copyright (c) 2025-2026 nomedialoaded. All rights reserved.
+
+Grooveboy is free to download and use. It is not open source.
+
+You may:
+  - use Grooveboy for free, for as long as you like, at home, on stage and in the studio;
+  - release, sell and stream the music you make with it: your music is yours;
+  - share unmodified copies of the official download, free of charge, with this licence included.
+
+You may not, without written permission from nomedialoaded:
+  - sell Grooveboy, or charge for copies of it;
+  - bundle it with, or preinstall it on, hardware or other products that are sold or rented;
+  - distribute modified versions, or decompile or reverse-engineer it to make them;
+  - use the name "Grooveboy" or its logo for other products.
+
+Grooveboy is provided "as is", without warranty of any kind. nomedialoaded is not liable for any
+damage or loss of data that comes from using it. Keep backups of your projects.
+
+Grooveboy was designed, sound-designed and tested by hand on real hardware, and written with AI
+assistance (Claude Code).
+
+
+Third-party components
+----------------------
+
+These parts are not covered by the licence above; they keep their own licences.
+
+- SDL 1.2 (Simple DirectMedia Layer): GNU LGPL 2.1. Grooveboy links to it dynamically and uses the
+  copy on the system. Source: https://www.libsdl.org
+- SDL_ttf 2.0 (lib/libSDL_ttf-2.0.so.0 on the RG35XX): zlib licence. Source: https://github.com/libsdl-org/SDL_ttf
+- FreeType (lib/libfreetype.so.6 on the RG35XX), used under the FreeType Licence (FTL):
+  Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
+- uClibc (the C library of the RG35XX system): GNU LGPL 2.1, used dynamically from the system.
+- Fonts VT323 and Pixelify Sans: SIL Open Font License 1.1 (fonts/OFL-*.txt).
